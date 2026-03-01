@@ -18,7 +18,7 @@ import {
     RIGHT_CONTRIBUTION_PLAN_SEARCH, 
     RIGHT_PAYMENT_PLAN_SEARCH
 } from "./constants";
-import { FormattedMessage } from "@openimis/fe-core";
+import { FormattedMessage } from "@stssocialst-stp/fe-core";
 
 const ROUTE_CONTRIBUTION_PLANS = "contributionPlans";
 const ROUTE_CONTRIBUTION_PLAN = "contributionPlans/contributionPlan";

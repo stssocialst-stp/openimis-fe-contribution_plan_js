@@ -13,7 +13,7 @@ import {
   Helmet,
   decodeId,
   journalize,
-} from "@openimis/fe-core";
+} from "@stssocialst-stp/fe-core";
 import { MAX_PERIODICITY_VALUE, MIN_PERIODICITY_VALUE } from "../constants";
 import {
   fetchContributionPlanBundle,

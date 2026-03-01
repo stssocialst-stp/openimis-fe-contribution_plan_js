@@ -10,7 +10,7 @@ import {
     coreConfirm,
     journalize,
     Contributions
-} from "@openimis/fe-core";
+} from "@stssocialst-stp/fe-core";
 import { fetchContributionPlans, deleteContributionPlan } from "../actions";
 import { bindActionCreators } from "redux";
 import { connect } from "react-redux";

@@ -11,7 +11,7 @@ import {
     journalize,
     PublishedComponent,
     Contributions
-} from "@openimis/fe-core";
+} from "@stssocialst-stp/fe-core";
 import { fetchPaymentPlans, deletePaymentPlan } from "../actions";
 import { bindActionCreators } from "redux";
 import { connect } from "react-redux";

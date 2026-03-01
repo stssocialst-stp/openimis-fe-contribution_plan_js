@@ -7,7 +7,7 @@ import {
   formatMessageWithValues,
   Helmet,
   journalize,
-} from "@openimis/fe-core";
+} from "@stssocialst-stp/fe-core";
 import { injectIntl } from "react-intl";
 import { withTheme, withStyles } from "@material-ui/core/styles";
 import { bindActionCreators } from "redux";

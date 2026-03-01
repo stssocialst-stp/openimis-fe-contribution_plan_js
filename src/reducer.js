@@ -7,7 +7,7 @@ import {
   dispatchMutationResp,
   dispatchMutationErr,
   decodeId,
-} from "@openimis/fe-core";
+} from "@stssocialst-stp/fe-core";
 
 function reducer(
   state = {

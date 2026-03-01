@@ -10,7 +10,7 @@ import {
   TextInput,
   NumberInput,
   PublishedComponent,
-} from "@openimis/fe-core";
+} from "@stssocialst-stp/fe-core";
 import {
   DATE_TO_DATETIME_SUFFIX,
   GREATER_OR_EQUAL_LOOKUP,

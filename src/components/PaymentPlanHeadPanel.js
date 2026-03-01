@@ -10,7 +10,7 @@ import {
     NumberInput,
     Contributions,
     ValidatedTextInput,
-} from "@openimis/fe-core";
+} from "@stssocialst-stp/fe-core";
 import { connect } from "react-redux";
 import { injectIntl } from "react-intl";
 import { withTheme, withStyles } from "@material-ui/core/styles";

@@ -15,7 +15,7 @@ import {
   NumberInput,
   Contributions,
   ValidatedTextInput,
-} from "@openimis/fe-core";
+} from "@stssocialst-stp/fe-core";
 import {
   contributionPlanCodeValidation,
   contributionPlanCodeClear,

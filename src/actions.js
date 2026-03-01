@@ -6,7 +6,7 @@ import {
   decodeId,
   formatGQLString,
   graphqlWithVariables,
-} from "@openimis/fe-core";
+} from "@stssocialst-stp/fe-core";
 import { isBase64Encoded } from "./utils";
 import { PAYMENT_PLAN_TYPE } from "./constants";
 

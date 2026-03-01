@@ -12,7 +12,7 @@ import {
   PublishedComponent,
   decodeId,
   Contributions,
-} from "@openimis/fe-core";
+} from "@stssocialst-stp/fe-core";
 import {
   EMPTY_PERIODICITY_VALUE,
   MIN_PERIODICITY_VALUE,

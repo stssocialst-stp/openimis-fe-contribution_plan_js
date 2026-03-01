@@ -13,7 +13,7 @@ import {
   PublishedComponent,
   NumberInput,
   ValidatedTextInput,
-} from "@openimis/fe-core";
+} from "@stssocialst-stp/fe-core";
 import {
   contributionPlanBundleCodeValidation,
   contributionPlanBundleCodeClear,

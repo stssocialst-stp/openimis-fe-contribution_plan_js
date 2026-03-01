@@ -1,5 +1,5 @@
 import React, { Component } from "react";
-import { FormattedMessage, withModulesManager, SelectInput } from "@openimis/fe-core";
+import { FormattedMessage, withModulesManager, SelectInput } from "@stssocialst-stp/fe-core";
 import { fetchPickerPaymentPlans } from "../actions"
 import { bindActionCreators } from "redux";
 import { connect } from "react-redux";
