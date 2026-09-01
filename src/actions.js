@@ -349,6 +349,11 @@ function formatPaymentPlanGQL(paymentPlan, isReplaceMutation = false) {
             : ""
         }
         ${
+          !!paymentPlan.benefitPlanTypeName
+            ? `benefitPlanType: "${formatGQLString(paymentPlan.benefitPlanTypeName.replace(/\s+/g, ''))}"`
+            : ""
+        }
+        ${
           !!paymentPlan.benefitPlan
               ? (isBase64Encoded(paymentPlan.benefitPlan.id) 
                 ? `benefitPlanId: "${decodeId(paymentPlan.benefitPlan.id)}"` 

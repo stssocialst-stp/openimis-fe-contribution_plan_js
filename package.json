@@ -1,9 +1,9 @@
 {
   "name": "@stssocialst-stp/fe-contribution_plan",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "license": "AGPL-3.0-only",
   "description": "openIMIS Frontend Contribution Plan reference module",
- "repository": {
+  "repository": {
     "type": "git",
     "url": "https://github.com/stssocialst-stp/openimis-fe-contribution_plan_js"
   },
@@ -19,7 +19,7 @@
   "scripts": {
     "build": "rollup -c",
     "start": "rollup -c -w",
-    "prepare":"npm run build"
+    "prepare": "npm run build"
   },
   "peerDependency": {
     "react-intl": "^5.8.1"
