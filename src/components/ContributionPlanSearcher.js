@@ -182,7 +182,7 @@ class ContributionPlanSearcher extends Component {
         return (
             <Fragment>
                 <Searcher
-            quickSearch={{ filterKey: "search", placeholder: "Pesquisar por código, nome..." }}
+            quickSearch={{ filterKey: "code_Icontains", placeholder: "Pesquisar por código, nome..." }}
             persistFilters
             searcherKey="contribution_plan_plans"
                     module="contributionPlan"
