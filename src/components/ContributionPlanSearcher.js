@@ -182,6 +182,9 @@ class ContributionPlanSearcher extends Component {
         return (
             <Fragment>
                 <Searcher
+            quickSearch={{ filterKey: "search", placeholder: "Pesquisar por código, nome..." }}
+            persistFilters
+            searcherKey="contribution_plan_plans"
                     module="contributionPlan"
                     FilterPane={ContributionPlanFilter}
                     fetch={this.fetch}

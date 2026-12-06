@@ -179,6 +179,9 @@ class ContributionPlanBundleSearcher extends Component {
         return (
             <Fragment>
                 <Searcher
+            quickSearch={{ filterKey: "search", placeholder: "Pesquisar por código, nome..." }}
+            persistFilters
+            searcherKey="contribution_plan_bundles"
                     module="contributionPlan"
                     FilterPane={ContributionPlanBundleFilter}
                     fetch={this.fetch}

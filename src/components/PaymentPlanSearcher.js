@@ -227,6 +227,9 @@ class PaymentPlanSearcher extends Component {
         return (
             <Fragment>
                 <Searcher
+            quickSearch={{ filterKey: "search", placeholder: "Pesquisar por código, nome..." }}
+            persistFilters
+            searcherKey="contribution_plan_payment_plans"
                     module="contributionPlan"
                     FilterPane={PaymentPlanFilter}
                     fetch={this.fetch}
